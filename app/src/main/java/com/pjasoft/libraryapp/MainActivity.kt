@@ -30,7 +30,7 @@ class MainActivity : ComponentActivity() {
                 val navController = rememberNavController()
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     NavHost(
-                        startDestination = "counter",
+                        startDestination = "books",//"counter",
                         navController = navController
                     ){
                         composable(route = "books") {

@@ -51,7 +51,7 @@ fun Header(innerPadding: PaddingValues){
                 modifier = Modifier.weight(1f)
             ) {
                 Text(
-                    text = "Hola Juan",
+                    text = "Hola Maria",
                     color = colors.onPrimary,
                     style = typography.headlineSmall
                 )
